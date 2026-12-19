@@ -22,7 +22,7 @@ I've rebranded from this account to **TaterBytes**! This account is kept active 
   <a href="https://github.com/TaterBytes">
     <img src="https://img.shields.io/badge/Go_to_TaterBytes-bc13fe?style=for-the-badge&logo=github&logoColor=white" alt="Go to TaterBytes" />
   </a>
-  <a href="https://discord.gg/xXNPy25vm" target="_blank">
+  <a href="https://discord.gg/vD7RKFPavG" target="_blank">
     <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord Community" />
   </a>
 </div>
